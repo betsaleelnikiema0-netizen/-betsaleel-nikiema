@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nikiema BETSALEEL</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background: #1c1c1c;
+    padding: 20px;
+    border-bottom: 2px solid #d8b45a;
+}
+
+header h2 {
+    color: #d8b45a;
+    margin: 5px;
+}
+
+nav {
+    background: #252525;
+    padding: 15px 5px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: #d8b45a;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+h1, h2 {
+    color: #d8b45a;
+}
+
+.accueil {
+    padding: 55px 15px;
+}
+
+.photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid #d8b45a;
+    object-fit: cover;
+    margin: 20px;
+}
+
+.carte {
+    background: #252525;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #444;
+}
+
+p {
+    color: #ddd;
+    line-height: 1.7;
+}
+
+button {
+    background: #d8b45a;
+    color: black;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 8px;
+}
+
+button:hover {
+    background: #f0d080;
+}
+
+.projet {
+    background: #333;
+    padding: 18px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+footer {
+    background: #1c1c1c;
+    padding: 25px;
+    color: #d8b45a;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #d8b45a;
+}
+
+#haut {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    border-radius: 50%;
+}
+
+.article {
+    background: #252525;
+    margin: 20px;
+    padding: 22px;
+    border-radius: 15px;
+    border: 1px solid #d8b45a;
+    text-align: left;
+}
+
+.article h2 {
+    text-align: center;
+}
+
+.article img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.article-date {
+    color: #d8b45a;
+    font-size: 13px;
+}
+
+.article p {
+    line-height: 1.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>NB.</h2>
+    <p>MON SITE PERSONNEL</p>
+</header>
+
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#apropos">À propos</a>
+    <a href="#passions">Passions</a>
+    <a href="#projets">Projets</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="accueil" id="accueil">
+
+    <h1>NIKIEMA</h1>
+    <h1>BETSALEEL</h1>
+
+    <img src="photo.png"
+         alt="Photo de Nikiema"
+         class="photo">
+
+    <p>Bienvenue dans mon univers !</p>
+
+    <p>
+        Technologie, créativité et innovation.
+        Découvrez mon univers personnel.
+    </p>
+
+    <button onclick="location.href='#projets'">
+        Découvrir mes projets
+    </button>
+
+</section>
+
+<section class="carte" id="apropos">
+
+    <h2>À propos de moi</h2>
+
+    <p>
+        Bonjour ! Je suis Nikiema BETSALEEL.
+        Je découvre le monde de la technologie
+        et j'apprends à créer des sites web.
+    </p>
+
+    <p>
+        Mon objectif est d'apprendre,
+        de créer et de partager mes idées.
+    </p>
+
+</section>
+
+<section class="carte" id="passions">
+
+    <h2>Mes passions</h2>
+
+    <p>💻 Technologie et informatique</p>
+    <p>🚀 Créativité et innovation</p>
+    <p>📚 Apprentissage et découverte</p>
+
+</section>
+
+<section class="carte" id="projets">
+
+    <h2>Mes projets</h2>
+
+    <p>
+        Voici quelques espaces où je présenterai
+        mes réalisations.
+    </p>
+
+    <div class="projet">
+        <h3>Projet 1 : Mon premier site web</h3>
+        <p>
+            La création de mon premier site personnel
+            avec HTML et CSS.
+        </p>
+        <button onclick="alert('Bienvenue dans mon premier projet !')">
+            En savoir plus
+        </button>
+    </div>
+
+    <div class="projet">
+        <h3>Projet 2 : À venir</h3>
+        <p>
+            Un nouvel espace pour mes prochaines créations.
+        </p>
+        <button onclick="alert('Ce projet sera bientôt disponible !')">
+            En savoir plus
+        </button>
+    </div>
+
+</section>
+
+<section class="carte" id="contact">
+
+    <h2>Me contacter</h2>
+
+    <p>
+        Merci de visiter mon site !
+        Tu peux me retrouver sur mes réseaux
+        lorsque j'ajouterai mes liens.
+    </p>
+
+</section>
+
+<section class="carte" id="journal">
+    <h2>Mon Journal – Idées & Technologies</h2>
+    <p>
+        Mes découvertes, mes apprentissages
+        et mes réflexions sur la technologie.
+    </p>
+
+    <article class="article">
+        <img
+          src="programmation.jpg"
+          alt="Ordinateur avec du code informatique"
+        >
+
+        <p class="article-date">
+            10 décembre 2026
+        </p>
+
+        <h2>Mon premier pas dans la programmation</h2>
+
+        <p>
+            Je découvre progressivement le monde
+            de la programmation et de la création
+            de sites web.
+        </p>
+
+        <p>
+            J'ai commencé avec HTML Editor pour
+            apprendre à écrire mes premières
+            lignes de code.
+        </p>
+
+        <p>
+            Au début, je ne connaissais pas grand-chose
+            à la création de sites web. Petit à petit,
+            j'ai appris à organiser une page, ajouter
+            des couleurs, insérer une photo et créer
+            des boutons.
+        </p>
+
+        <p>
+            Aujourd'hui, j'ai réussi à créer et publier
+            mon premier site personnel sur Internet.
+        </p>
+
+        <p>
+            Ce n'est que le début de mon apprentissage.
+            Mon objectif est de continuer à découvrir
+            la technologie et réaliser d'autres projets.
+        </p>
+
+        <h3>Bienvenue dans mon univers !</h3>
+    </article>
+</section>
+
+<footer>
+    © 2026 Nikiema BETSALEEL
+    <p>Merci de votre visite !</p>
+</footer>
+
+<button id="haut"
+        onclick="location.href='#accueil'">
+    ↑
+</button>
+
+</body>
+</html>
